@@ -16,15 +16,15 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/react": "^4.0.190",
+    "@ai-sdk/react": "^4.0.212",
     "@shadcn/helpers": "0.3.0",
     "@tanstack/react-router": "1.170.42",
     "@tanstack/react-start": "~1.168.61",
     "@workspace/registry": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "ai": "^7.0.185",
+    "ai": "^7.1.16",
     "class-variance-authority": "^0.7.1",
-    "fumadocs-core": "16.19.8",
+    "fumadocs-core": "16.20.6",
     "lucide-react": "^0.577.0",
     "next-themes": "^0.4.6",
     "react": "^19.3.1",
@@ -32,23 +32,23 @@
     "shiki": "^3.23.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.70.2",
-    "@cloudflare/workers-types": "^5.20261129.1",
+    "@cloudflare/vite-plugin": "^1.72.3",
+    "@cloudflare/workers-types": "^5.20261217.1",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/router-cli": "^1.167.46",
     "@tanstack/router-plugin": "1.168.43",
-    "@types/node": "^22.20.7",
-    "@types/react": "^19.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.2.0",
     "@workspace/tsconfig": "workspace:*",
     "clsx": "^2.1.1",
-    "fumadocs-mdx": "^15.6.4",
-    "tailwind-merge": "^3.7.1",
+    "fumadocs-mdx": "^15.6.6",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "^7.3.8",
     "vite-tsconfig-paths": "^5.1.4",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.176.0"
   }
 }
